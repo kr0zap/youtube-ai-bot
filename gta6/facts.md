@@ -99,7 +99,7 @@
 
 ## Tendencias Virales — 2026-11-28
 - [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
+- [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
+- [Google News] Un jugador de GTA 6 tarda una semana en descargar el juego y comparte su desesperación en redes sociales - Diario AS — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUxfMElQNUlESXJyS3JGSWVhQTBTNDBkWGtILU
+- [Google News] GTA 6: ¿dónde encontrar las tres efigies de la misión del Skunk Ape? - Sortir à Paris — <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdVlTWUxyWWJTSldiaWl1RzkxVHJQTnVTVmc0VE
 - [Google News] Las ventas de GTA 6 llegan a los 53 millones de copias en su primera semana, según estima un análisis de mercado - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMijwJBVV95cUxPU1AwMHFvVWdadlBJc0dCRE91NXdxTzQ1WVZQbH
-- [Google News] Ventas España: GTA 6 es el mejor lanzamiento de la historia del país, sumando 1,1 millones entre físico y digital - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMUlXQzRMZVU3SFVJeXpVcGFDaDRIeW5sdGZuWW
-- [Google News] GTA VI: el videojuego que tiene el mundo paralizado - Telemundo — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazNZTGJacGhfMWJHUUlFMWlydVJyb2FTUmpYOX
-- [Google News] Rockstar confirma por qué no incluyó una parodia de Disney World en GTA 6. Había un buen motivo para ello - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTFzdTd4My1IcHplOTljcGJzT0Y2U2VrYVJoM3
