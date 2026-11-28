@@ -98,8 +98,8 @@
 - [Google News] Trucos de GTA 6: todos los códigos y cómo desbloquearlos - Red Bull — <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENTR0cWlvSnFEeFRZbl9KOUdnWmdMSDcyUWVuQm
 
 ## Tendencias Virales — 2026-11-28
-- [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
 - [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
+- [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
 - [Google News] Un jugador de GTA 6 tarda una semana en descargar el juego y comparte su desesperación en redes sociales - Diario AS — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUxfMElQNUlESXJyS3JGSWVhQTBTNDBkWGtILU
 - [Google News] GTA 6: ¿dónde encontrar las tres efigies de la misión del Skunk Ape? - Sortir à Paris — <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdVlTWUxyWWJTSldiaWl1RzkxVHJQTnVTVmc0VE
 - [Google News] Las ventas de GTA 6 llegan a los 53 millones de copias en su primera semana, según estima un análisis de mercado - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMijwJBVV95cUxPU1AwMHFvVWdadlBJc0dCRE91NXdxTzQ1WVZQbH
