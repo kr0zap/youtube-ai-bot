@@ -105,8 +105,8 @@
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 
 ## Tendencias Virales — 2026-11-29
-- [Google News] Todos los Talleres de GTA 6 y qué ofrece cada uno - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTZ2OHZUYl8yR3I1eVJyc3hGMU40czVWSmtJTi
-- [Google News] Mapa completo de Grand Theft Auto 6: tamaño, regiones y detalles - Vandal — <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHNIRldBcDBTVzk5VXdLTTk4b3hKdHlTZTJJZU
-- [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
-- [Google News] ‘Grand Theft Auto VI’: ¿el personaje de Lucía es transgénero? - Independent en Español — <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxONFlWZ1pGSWVSSGdJMmZOcDRHSjZnRDI0SUdWQV
-- [Google News] El secreto mejor guardado de GTA 6 es la clave de todo su diseño - IGN España — <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU1oeGFIamlFb2RmNGUzMkEyTFVnMkVYR3ROM0
+- [Google News] GTA 6: The 29 best Easter eggs and secrets found so far in Leonida - Indy100 — <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSzlza0xXUUNoTGRnNGdsWVpEV1NkN0pLQi1kbm
+- [Google News] How to Get Paul Walker's Green Mitsubishi Eclipse in GTA 6 - Mobalytics — <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9JYzV3TTFqeWtuVlJUd2x5VW1DU29MN0NlZlktb3
+- [Google News] GTA 6 Infinite Stash Bag Money Glitch – How to Make Millions in Minutes - PlayDayOne — <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaG9iblJROE5FSjJhMmhXR19kSml4OFl3WTVxMG
+- [Google News] GTA 6: 11 Things You Didn't Know You Could Do - IGN — <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFAxTzVjLThqUkNiRmlCczJnRkxuVk43ekI4TFdsWl
+- [Google News] GTA 6 Fans Think Eris Strife Sneakers Are A Final Fantasy 7 Easter Egg - IMDb — <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYVlTM2FiUDJRZ25EOXRWemVNdmpWTXBUTmIySE
