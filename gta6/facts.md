@@ -106,7 +106,7 @@
 
 ## Tendencias Virales — 2026-11-29
 - [Google News] El impacto de GTA 6 a una semana de su lanzamiento - CNN en Español — <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxONlQ5bzJCcmJPclRmRGp5bnB1RGcxLThkS01SVH
+- [Google News] Rockstar esconde una de las funciones más espectaculares de GTA 6 detrás de una misión secundaria que ni siqui - Diario AS — <a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZjVSal9xNDkxOGFxQmJIYnN5QUd3R0xLSm5HcW
 - [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
-- [Google News] El Capítulo 1 de GTA 6 me ha dado las 20 mejores horas de juego del 2026 y todo es gracias al riesgo que ha asumido Rockstar - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdFRvcGQyY0k3Q3BleUNIOFNqTTFrOVlXNHExUj
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
-- [Google News] Es oficial: GTA 6 está conectado con Red Dead Redemption 2 y este detalle lo demuestra - Vandal — <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkZpSWl5VHprTWJIczNXTXRERThMb0RoZUs1d2
+- [Google News] El Capítulo 1 de GTA 6 me ha dado las 20 mejores horas de juego del 2026 y todo es gracias al riesgo que ha asumido Rockstar - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdFRvcGQyY0k3Q3BleUNIOFNqTTFrOVlXNHExUj
