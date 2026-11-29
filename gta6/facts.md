@@ -106,7 +106,7 @@
 
 ## Tendencias Virales — 2026-11-29
 - [Google News] El impacto de GTA 6 a una semana de su lanzamiento - CNN en Español — <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxONlQ5bzJCcmJPclRmRGp5bnB1RGcxLThkS01SVH
-- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] Lista de todas las misiones principales de historia y capítulos de GTA 6 - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGpUTl9DR2R5RTJGMlBfU2xmbFZ4TkhPZzZVam
+- [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 - [Google News] GTA VI: el videojuego que tiene el mundo paralizado - Telemundo — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazNZTGJacGhfMWJHUUlFMWlydVJyb2FTUmpYOX
 - [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
-- [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
