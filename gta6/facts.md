@@ -105,8 +105,8 @@
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 
 ## Tendencias Virales — 2026-11-29
-- [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
-- [Google News] OVNI en GTA 6 - cómo iniciar la misión de la abducción OVNI, sueño del OVN, encontrar aliens en el Easter Egg - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzV1SWRlWm52bENKZkxZUUdfeHNaVnNrWEtBX2
-- [Google News] Un jugador de GTA 6 tarda una semana en descargar el juego y comparte su desesperación en redes sociales - Diario AS — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUxfMElQNUlESXJyS3JGSWVhQTBTNDBkWGtILU
-- [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
-- [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
+- [Google News] ‘GTA 6’ Has Two Main, Mirrored Endgame Problems - Forbes — <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTN2WjF4VzRELTRfdFJmSFhmNXRwTnMtWGJVU2
+- [Google News] How to Flip People Off in GTA 6 – Middle Finger Controls Explained - VICE — <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9zSzBidGV1Wk41bFk4QjNpNWtpc0h1cUVXdVhrWn
+- [Google News] Unofficial 'GTA 6' PC port makes rapid progress - Mashable — <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNF
+- [Google News] Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be' - PC Gamer — <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUdpWTdkMHpYaWRiaE0zbVNDdmZhWnc2dXFSTk
+- [Google News] GTA 6: Should You Accept Or Decline The Steroids In "Making Gainz"? - ScreenRant — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTnU4NzBLSjRHRTMyS3NLcktKYVlrdy0xSW4tdk
