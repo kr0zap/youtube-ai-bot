@@ -105,8 +105,8 @@
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 
 ## Tendencias Virales — 2026-11-29
+- [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
 - [Google News] Es oficial: GTA 6 está conectado con Red Dead Redemption 2 y este detalle lo demuestra - Vandal — <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkZpSWl5VHprTWJIczNXTXRERThMb0RoZUs1d2
+- [Google News] Todos los Talleres de GTA 6 y qué ofrece cada uno - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTZ2OHZUYl8yR3I1eVJyc3hGMU40czVWSmtJTi
 - [Google News] El impacto de GTA 6 a una semana de su lanzamiento - CNN en Español — <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxONlQ5bzJCcmJPclRmRGp5bnB1RGcxLThkS01SVH
 - [Google News] El secreto mejor guardado de GTA 6 es la clave de todo su diseño - IGN España — <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU1oeGFIamlFb2RmNGUzMkEyTFVnMkVYR3ROM0
-- [Google News] Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI' - Xataka — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVhPeHZLcU9fYmNKQjBrSUdHeWVIVnY2c1A4TV
-- [Google News] Rockstar esconde una de las funciones más espectaculares de GTA 6 detrás de una misión secundaria que ni siqui - Diario AS — <a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZjVSal9xNDkxOGFxQmJIYnN5QUd3R0xLSm5HcW
