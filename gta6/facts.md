@@ -105,8 +105,8 @@
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 
 ## Tendencias Virales — 2026-11-29
-- [Google News] GTA 6: The 29 best Easter eggs and secrets found so far in Leonida - Indy100 — <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSzlza0xXUUNoTGRnNGdsWVpEV1NkN0pLQi1kbm
-- [Google News] How to Get Paul Walker's Green Mitsubishi Eclipse in GTA 6 - Mobalytics — <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9JYzV3TTFqeWtuVlJUd2x5VW1DU29MN0NlZlktb3
-- [Google News] GTA 6 Infinite Stash Bag Money Glitch – How to Make Millions in Minutes - PlayDayOne — <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaG9iblJROE5FSjJhMmhXR19kSml4OFl3WTVxMG
-- [Google News] GTA 6: 11 Things You Didn't Know You Could Do - IGN — <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFAxTzVjLThqUkNiRmlCczJnRkxuVk43ekI4TFdsWl
-- [Google News] GTA 6 Fans Think Eris Strife Sneakers Are A Final Fantasy 7 Easter Egg - IMDb — <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYVlTM2FiUDJRZ25EOXRWemVNdmpWTXBUTmIySE
+- [Google News] No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjhPYk1Mcklad2dZbTZTRUVZOG4xc1FHN2FFaU
+- [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
+- [Google News] Mapa completo de Grand Theft Auto 6: tamaño, regiones y detalles - Vandal — <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHNIRldBcDBTVzk5VXdLTTk4b3hKdHlTZTJJZU
+- [Google News] Guía completa de GTA 6: todas las misiones, coleccionables, armas, vehículos, trucos, secretos y consejos para el 100% - VidaExtra — <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMWxHbW0tYlJldzRLc1hpYlBWUDh5SmJOM241Z3
+- [Google News] GTA 6 se acerca al top 10 de los juegos más vendidos de la historia en solo una semana - Infobae — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjg1NEcxMmdXcVRlR2ZQVGFPT2p5YWNCTi1TSG
