@@ -109,4 +109,4 @@
 - [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
 - [Google News] GTA VI: el videojuego que tiene el mundo paralizado - Telemundo — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazNZTGJacGhfMWJHUUlFMWlydVJyb2FTUmpYOX
 - [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
-- [Google News] GTA 6 en PC se queda sin Belobug, el port que superó los 60 FPS, después de que GitHub borrara su código y la cuenta de su creador - Tarreo — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFAxS1RRRWxmODVNY2NCcmVXcXhlVzJLZHVVLVVzRH
+- [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
