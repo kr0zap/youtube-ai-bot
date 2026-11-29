@@ -105,8 +105,8 @@
 - [Google News] GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlA4N2tKX19hTWx1SmZtMWctbnJvZGFZYjVUUF
 
 ## Tendencias Virales — 2026-11-29
-- [Google News] ‘GTA 6’ Has Two Main, Mirrored Endgame Problems - Forbes — <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTN2WjF4VzRELTRfdFJmSFhmNXRwTnMtWGJVU2
-- [Google News] How to Flip People Off in GTA 6 – Middle Finger Controls Explained - VICE — <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9zSzBidGV1Wk41bFk4QjNpNWtpc0h1cUVXdVhrWn
-- [Google News] Unofficial 'GTA 6' PC port makes rapid progress - Mashable — <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNF
-- [Google News] Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be' - PC Gamer — <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxONUdpWTdkMHpYaWRiaE0zbVNDdmZhWnc2dXFSTk
-- [Google News] GTA 6: Should You Accept Or Decline The Steroids In "Making Gainz"? - ScreenRant — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTnU4NzBLSjRHRTMyS3NLcktKYVlrdy0xSW4tdk
+- [Google News] El impacto de GTA 6 a una semana de su lanzamiento - CNN en Español — <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxONlQ5bzJCcmJPclRmRGp5bnB1RGcxLThkS01SVH
+- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] GTA VI: el videojuego que tiene el mundo paralizado - Telemundo — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazNZTGJacGhfMWJHUUlFMWlydVJyb2FTUmpYOX
+- [Google News] ‘GTA VI’, el juego que supera a Hollywood - El Rancagüino — <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmhtck1UNlBEb2JmNkRIbmVNZkRhZUZwRHZlRH
+- [Google News] GTA 6 en PC se queda sin Belobug, el port que superó los 60 FPS, después de que GitHub borrara su código y la cuenta de su creador - Tarreo — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFAxS1RRRWxmODVNY2NCcmVXcXhlVzJLZHVVLVVzRH
