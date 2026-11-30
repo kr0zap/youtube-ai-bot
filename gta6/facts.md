@@ -112,8 +112,8 @@
 - [Google News] GTA 6 se acerca al top 10 de los juegos más vendidos de la historia en solo una semana - Infobae — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjg1NEcxMmdXcVRlR2ZQVGFPT2p5YWNCTi1TSG
 
 ## Tendencias Virales — 2026-11-30
-- [Google News] Trucos de GTA 6: todos los códigos y cómo desbloquearlos - Red Bull — <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZHRJRmJqTWh1Y2daVkIwUUpBR1EtdjZkS2RSV1
-- [Google News] No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjhPYk1Mcklad2dZbTZTRUVZOG4xc1FHN2FFaU
-- [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
-- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
-- [Google News] Flores, compras y atracos: ¿quiénes somos cuando jugamos al ‘GTA VI’? - The Conversation — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONUd6dVFzT2hlQjI0Q2lqSEhfZjdxX3JRdE9CZj
+- [Google News] Nuevo parche de GTA 6: aquí tienes los 110 cambios en la actualización de Rockstar para PS5 y Xbox Series - VidaExtra — <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpuQ3Z3T3NkQ2dhVUxoWGptR3ZRUjdBa0N5N2
+- [Google News] Los jugadores de XBOX pierden una de sus grandes ventajas en GTA 6 con su nueva actualización. Todos los cambios del parche 930.087.001 - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSEtsaWtlOU1pNmFkc0lLSFRKYnFYT3ptanVRQ1
+- [Google News] GTA 6 recibe la actualización 1.003 en PS5 y Xbox para corregir errores de las misiones, la climatología y otros aspectos, aunque los fans esperan que no se elimine este glitch - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMiuwJBVV95cUxPMTFtdDRnTC01N1gzMW1FSUM5Tnl0VWFVaFI3NU
+- [Google News] Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 01.003.000? - Vandal — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERVekdXOUs3NFR4T0dubDBVQUt0NzNPS2hGRk
+- [Google News] Grand Theft Auto VI lanza una nueva actualización - IGN España — <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOME1RQWpTUGdvTG9Jb2M4X0k4Y3RmU0pRenhlMz
