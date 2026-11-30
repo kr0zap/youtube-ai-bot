@@ -112,8 +112,8 @@
 - [Google News] GTA 6 se acerca al top 10 de los juegos más vendidos de la historia en solo una semana - Infobae — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjg1NEcxMmdXcVRlR2ZQVGFPT2p5YWNCTi1TSG
 
 ## Tendencias Virales — 2026-11-30
+- [Google News] GTA 6 esconde el legendario Mitsubishi Eclipse de ‘Fast and Furious’: dónde encontrar el coche de Paul Walker - Diario AS — <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjA5dVA2bGZFWVNJX29FOGpkdG50WkdjczlJZ1
 - [Google News] Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 01.003.000? - Vandal — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERVekdXOUs3NFR4T0dubDBVQUt0NzNPS2hGRk
-- [Google News] Guía completa de la historia de GTA 6: todas las misiones del capítulo 1 - En el paraíso - Diario AS — <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQThRTGF2V09CMzU5NmhPamYtQ3NEQWVNU1QtSG
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
+- [Google News] ¿Cuál es la misión final del Capítulo 3 de GTA 6? - Qué debes hacer antes del Punto de no retorno - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWhQMGRjRWFVUW4yMTJjd0VRVUFMVTZNRDVoRV
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 110 cambios en la actualización de Rockstar para PS5 y Xbox Series - VidaExtra — <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpuQ3Z3T3NkQ2dhVUxoWGptR3ZRUjdBa0N5N2
-- [Google News] Los jugadores de XBOX pierden una de sus grandes ventajas en GTA 6 con su nueva actualización. Todos los cambios del parche 930.087.001 - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSEtsaWtlOU1pNmFkc0lLSFRKYnFYT3ptanVRQ1
