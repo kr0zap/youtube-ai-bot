@@ -114,6 +114,6 @@
 ## Tendencias Virales — 2026-11-30
 - [Google News] GTA 6 esconde el legendario Mitsubishi Eclipse de ‘Fast and Furious’: dónde encontrar el coche de Paul Walker - Diario AS — <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjA5dVA2bGZFWVNJX29FOGpkdG50WkdjczlJZ1
 - [Google News] Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 01.003.000? - Vandal — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERVekdXOUs3NFR4T0dubDBVQUt0NzNPS2hGRk
-- [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
-- [Google News] ¿Cuál es la misión final del Capítulo 3 de GTA 6? - Qué debes hacer antes del Punto de no retorno - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWhQMGRjRWFVUW4yMTJjd0VRVUFMVTZNRDVoRV
-- [Google News] Nuevo parche de GTA 6: aquí tienes los 110 cambios en la actualización de Rockstar para PS5 y Xbox Series - VidaExtra — <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpuQ3Z3T3NkQ2dhVUxoWGptR3ZRUjdBa0N5N2
+- [Google News] ‘GTA 6’: ¿cuántos autos puedes tener y qué otras propiedades puedes comprar? - Independent en Español — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXhlaHREZnpvZ2YyZlc4c0JIekZZVnJFSS1YSE
+- [Google News] GTA 6 lanza la actualización 1.003.000: notas del parche del 30 de noviembre y mejoras - IGN Latinoamérica — <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGxhdkFtbmkxRXBhcVlnWGtJQWhJVE9IcHRocV
+- [Google News] Actualización GTA 6: parche 1.003.000, tamaño y cambios - DUPLOS.CL — <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3JNR1BMNGJJajREU1lOcVh5aHhiY0pKQktUd0
