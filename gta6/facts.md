@@ -115,5 +115,5 @@
 - [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
 - [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
 - [Google News] No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjhPYk1Mcklad2dZbTZTRUVZOG4xc1FHN2FFaU
-- [Google News] Descarga gratis el port para PC de GTA 6 hecho para tarjetas AMD Radeon, que se configura solo y trae Frame Generation - Tarreo — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEhfb3l1cm9xamFHZWlNQW9RenNmSThzemZSbS
 - [Google News] Flores, compras y atracos: ¿quiénes somos cuando jugamos al ‘GTA VI’? - The Conversation — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONUd6dVFzT2hlQjI0Q2lqSEhfZjdxX3JRdE9CZj
+- [Google News] Descarga gratis el port para PC de GTA 6 hecho para tarjetas AMD Radeon, que se configura solo y trae Frame Generation - Tarreo — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEhfb3l1cm9xamFHZWlNQW9RenNmSThzemZSbS
