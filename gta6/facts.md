@@ -112,8 +112,8 @@
 - [Google News] GTA 6 se acerca al top 10 de los juegos más vendidos de la historia en solo una semana - Infobae — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjg1NEcxMmdXcVRlR2ZQVGFPT2p5YWNCTi1TSG
 
 ## Tendencias Virales — 2026-11-30
+- [Google News] Trucos de GTA 6: todos los códigos y cómo desbloquearlos - Red Bull — <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZHRJRmJqTWh1Y2daVkIwUUpBR1EtdjZkS2RSV1
+- [Google News] No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjhPYk1Mcklad2dZbTZTRUVZOG4xc1FHN2FFaU
 - [Google News] 'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta - Xataka — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDg1QzY0MVFSdzZkWDhGSUV1TjFiMDdiR0hKMl
 - [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
-- [Google News] No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdjhPYk1Mcklad2dZbTZTRUVZOG4xc1FHN2FFaU
 - [Google News] Flores, compras y atracos: ¿quiénes somos cuando jugamos al ‘GTA VI’? - The Conversation — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONUd6dVFzT2hlQjI0Q2lqSEhfZjdxX3JRdE9CZj
-- [Google News] Descarga gratis el port para PC de GTA 6 hecho para tarjetas AMD Radeon, que se configura solo y trae Frame Generation - Tarreo — <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEhfb3l1cm9xamFHZWlNQW9RenNmSThzemZSbS
