@@ -120,7 +120,7 @@
 
 ## Tendencias Virales — 2026-12-01
 - [Google News] GTA 6 esconde el legendario Mitsubishi Eclipse de ‘Fast and Furious’: dónde encontrar el coche de Paul Walker - Diario AS — <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjA5dVA2bGZFWVNJX29FOGpkdG50WkdjczlJZ1
-- [Google News] GTA 6: Los mejores easter eggs y recompensas - Vandal — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1
 - [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 01.003.000? - Vandal — <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERVekdXOUs3NFR4T0dubDBVQUt0NzNPS2hGRk
 - [Google News] ‘GTA 6’: ¿cuántos autos puedes tener y qué otras propiedades puedes comprar? - Independent en Español — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXhlaHREZnpvZ2YyZlc4c0JIekZZVnJFSS1YSE
-- [Google News] GTA 6 no repetirá uno de los mayores errores de GTA 5: Rockstar confirma que habrá expansiones de contenido, además de GTA Online - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzNoSGVrclJpM01uWGQxcHhWUXFfbUFOWGxqeG
+- [Google News] Actualización de GTA 6 del 30 de noviembre: qué corrige en PS5 y Xbox, del clima a la primera persona - Bloomberg Línea — <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkliT2VkUlBZWENtaDRHdDlrVTdqNm5oUzRqbm
