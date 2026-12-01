@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] Los mejores vehículos para cada situación en GTA 6 - Red Bull — <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMHhuSEthTFU5eDZPRDZ5NkQxNFd2amhYbnZESF
-- [Google News] GTA 6 tardó 13 años en llegar, pero Rockstar se atreve con una promesa esperanzadora para el futuro - IGN España — <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcU1xbW5wUUxDTVItVGg2Z2hNdE5GQkxYUDhNSz
-- [Google News] ¿Rockstar reveló por accidente la fecha de lanzamiento de GTA VI en PC? Los jugadores encontraron un parámetro específico - iXBT.games — <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWdOVmplRHBxZ2FWNmxxUXhqeWwwVjIzQ1ZuME
-- [Google News] GTA 6 está preparado para el futuro: Rockstar podrá expandir el mapa si lo necesita para expansiones o GTA Online - Vandal — <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQeERuZVpXeDJ3dWNvYUkzeGNqakhHbWJFSDducG
-- [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
+- [Google News] Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company - Mashable — <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xz
+- [Google News] GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame - GameSpot — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0xNR0lHMWNrVFFsLW5kemdEYUNLNUd0UVlHWV
+- [Google News] Can You Sell Watches in GTA 6? What to Do With Stolen Watches - VICE — <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBSd2Q5cV9zQnM0enNrYlBqc2lmYUszbW5ZcjF0U0
+- [Google News] 10 Problems ‘GTA 6’ Should Patch As Soon As It Can - Forbes — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQi1Ub3BmZE5nNGcyWkFGNDJtaGdJei16U1ZSQ0
+- [Google News] GTA 6 to bring back single-player DLC as expansion teased alongside online mode - GAMINGbible — <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVh3NFVJMHQtQTVGeFNFLXNJczFKeTdTUWUxS2
