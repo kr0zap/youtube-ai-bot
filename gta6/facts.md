@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] How to find and escape the Saw trap Easter egg in GTA 6 - Polygon.com — <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9FWGVVSFk5dW5OWlhCZmJnNDREcmxJb3FkMkpGdG
-- [Google News] GTA 6 Alien Abduction: How to access the alien storyline explained - Radio Times — <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNTlFkN21FdXdjTE1teUNuSGROSXI0bDA1VnBWdV
-- [Google News] 10 Best Easter Eggs In GTA 6 - ScreenRant — <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRDNYdE45VUFsTnV2ZTd2MmUyemxwUnN0NFRWRV
-- [Google News] How to Find the Hidden Silent Hill Easter Egg in GTA VI - Rely on Horror — <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXRkXzhsbzNveUZWbGxpOThHbHJfSXJvVzcwdG
-- [Google News] GTA 6 Has a Terrifying Haunted Car Easter Egg! - IGN Africa — <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOU3V1N1d1SFVOSEh2R3o2V181cUhMNGdCWHMwUV
+- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] GTA 6: ¿Cómo se consigue el 100% y se comprueba el progreso? - Vandal — <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxON09UMGFiWVpnMHBCckhpaGIzUWpaZ1NKaHIzaz
+- [Google News] GTA 6 llega al Steam de los ports con versiones para tarjetas NVIDIA y AMD que se instalan y actualizan con un clic - Tarreo — <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1ON0NqRUs0WG5GSE9hblhaTHNvMlg3eFJJSWp6Mn
+- [Google News] Rockstar confirma sus planes de futuro con GTA 6, y ya los estamos viendo en marcha - IGN España — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnJ4Z3NuM292RGZXUGdKYXRQYTlWUE9XWjlXWH
+- [Google News] GTA 6 no repetirá uno de los mayores errores de GTA 5: Rockstar confirma que habrá expansiones de contenido, además de GTA Online - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzNoSGVrclJpM01uWGQxcHhWUXFfbUFOWGxqeG
