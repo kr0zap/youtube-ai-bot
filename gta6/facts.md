@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] 'GTA 6' November 30 update patch notes: The biggest changes and fixes - Mashable — <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE4yR0hUQmdiRXE5Z1Z6cWw1SFFZTDFJX3JBdXlOTj
-- [Google News] How to get the Buckingham Jubilee in GTA 6 (Randy's wishlist) - PC Gamer — <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0NGd1JOSXRDN2lUUWhTSC0yMktEVWxOTjB4YU
-- [Google News] GTA 6's Map Is Built for Future Updates, According to Rockstar Games - IGN — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQRC05LXRtUjIxU0sxeFJDLVBMM0F6N01NRnVSOF
-- [Google News] All 8 'GTA 6' Endings, Ranked From Worst To Best - MovieWeb — <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQ25KVHVtNWZwbHgxNnlfdTFadnN4QmpuelZQNU
-- [Google News] Man Claiming to Be GTA 6 Character Accused of Thanksgiving Crime Spree - People.com — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1lrdGh6XzJzZEgtVm16UjR1VWZaTklSQ3Q0Zn
+- [Google News] GTA 6 esconde el legendario Mitsubishi Eclipse de ‘Fast and Furious’: dónde encontrar el coche de Paul Walker - Diario AS — <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTjA5dVA2bGZFWVNJX29FOGpkdG50WkdjczlJZ1
+- [Google News] GTA 6: Los mejores easter eggs y recompensas - Vandal — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1
+- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] ‘GTA 6’: ¿cuántos autos puedes tener y qué otras propiedades puedes comprar? - Independent en Español — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXhlaHREZnpvZ2YyZlc4c0JIekZZVnJFSS1YSE
+- [Google News] GTA 6 no repetirá uno de los mayores errores de GTA 5: Rockstar confirma que habrá expansiones de contenido, además de GTA Online - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzNoSGVrclJpM01uWGQxcHhWUXFfbUFOWGxqeG
