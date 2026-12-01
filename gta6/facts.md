@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company - Mashable — <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xz
-- [Google News] GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame - GameSpot — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0xNR0lHMWNrVFFsLW5kemdEYUNLNUd0UVlHWV
-- [Google News] Can You Sell Watches in GTA 6? What to Do With Stolen Watches - VICE — <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBSd2Q5cV9zQnM0enNrYlBqc2lmYUszbW5ZcjF0U0
 - [Google News] 10 Problems ‘GTA 6’ Should Patch As Soon As It Can - Forbes — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQi1Ub3BmZE5nNGcyWkFGNDJtaGdJei16U1ZSQ0
-- [Google News] GTA 6 to bring back single-player DLC as expansion teased alongside online mode - GAMINGbible — <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVh3NFVJMHQtQTVGeFNFLXNJczFKeTdTUWUxS2
+- [Google News] Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company - Mashable — <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xz
+- [Google News] How Long Will GTA 6 Online Take to Come Out? Everything We Know So Far - VICE — <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHN4clZ6Vjk2bndfTTN4WGFvLWk0VE1FbUpTUX
+- [Google News] Here's every GTA 6 mission and chapter - PC Gamer — <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9WYTdaYy11NjN5YkJacjV5ZHZaSTRwZThfN2tiQ3
+- [Google News] GTA VI is so big that I keep discovering new things even after beating it - The Verge — <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS1I1VUtoZE5veXViWjd2dFBvQllDQzJacmtTQ0
