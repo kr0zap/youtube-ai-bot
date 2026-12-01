@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] 10 Problems ‘GTA 6’ Should Patch As Soon As It Can - Forbes — <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQi1Ub3BmZE5nNGcyWkFGNDJtaGdJei16U1ZSQ0
-- [Google News] Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company - Mashable — <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xz
-- [Google News] How Long Will GTA 6 Online Take to Come Out? Everything We Know So Far - VICE — <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHN4clZ6Vjk2bndfTTN4WGFvLWk0VE1FbUpTUX
-- [Google News] Here's every GTA 6 mission and chapter - PC Gamer — <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9WYTdaYy11NjN5YkJacjV5ZHZaSTRwZThfN2tiQ3
-- [Google News] GTA VI is so big that I keep discovering new things even after beating it - The Verge — <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS1I1VUtoZE5veXViWjd2dFBvQllDQzJacmtTQ0
+- [Google News] Los mejores vehículos para cada situación en GTA 6 - Red Bull — <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMHhuSEthTFU5eDZPRDZ5NkQxNFd2amhYbnZESF
+- [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
+- [Google News] GTA: Todas las misiones secundarias, cómo completarlas y recompensas - Vandal — <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHRNSWdzS1JUUmg4U29ZSUdQYVpqODlsVkNCeT
+- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
+- [Google News] ¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVEg5U2Yxa3lZS2RGYjBVNWY1Y2VaVDFFWml1aV
