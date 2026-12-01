@@ -119,8 +119,8 @@
 - [Google News] Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka — <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTU
 
 ## Tendencias Virales — 2026-12-01
-- [Google News] Guía de GTA 6: todas nuestras guías y walkthroughs de Grand Theft Auto VI - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE56YkMxTmZkcWxUSnhFelFRWUl6Q0pGTC1UYjE2Rm
-- [Google News] GTA 6: ¿Cómo se consigue el 100% y se comprueba el progreso? - Vandal — <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxON09UMGFiWVpnMHBCckhpaGIzUWpaZ1NKaHIzaz
-- [Google News] GTA 6 llega al Steam de los ports con versiones para tarjetas NVIDIA y AMD que se instalan y actualizan con un clic - Tarreo — <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1ON0NqRUs0WG5GSE9hblhaTHNvMlg3eFJJSWp6Mn
-- [Google News] Rockstar confirma sus planes de futuro con GTA 6, y ya los estamos viendo en marcha - IGN España — <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnJ4Z3NuM292RGZXUGdKYXRQYTlWUE9XWjlXWH
-- [Google News] GTA 6 no repetirá uno de los mayores errores de GTA 5: Rockstar confirma que habrá expansiones de contenido, además de GTA Online - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzNoSGVrclJpM01uWGQxcHhWUXFfbUFOWGxqeG
+- [Google News] Los mejores vehículos para cada situación en GTA 6 - Red Bull — <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMHhuSEthTFU5eDZPRDZ5NkQxNFd2amhYbnZESF
+- [Google News] GTA 6 tardó 13 años en llegar, pero Rockstar se atreve con una promesa esperanzadora para el futuro - IGN España — <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcU1xbW5wUUxDTVItVGg2Z2hNdE5GQkxYUDhNSz
+- [Google News] ¿Rockstar reveló por accidente la fecha de lanzamiento de GTA VI en PC? Los jugadores encontraron un parámetro específico - iXBT.games — <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWdOVmplRHBxZ2FWNmxxUXhqeWwwVjIzQ1ZuME
+- [Google News] GTA 6 está preparado para el futuro: Rockstar podrá expandir el mapa si lo necesita para expansiones o GTA Online - Vandal — <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQeERuZVpXeDJ3dWNvYUkzeGNqakhHbWJFSDducG
+- [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
