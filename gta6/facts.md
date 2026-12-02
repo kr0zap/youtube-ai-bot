@@ -127,7 +127,7 @@
 
 ## Tendencias Virales — 2026-12-02
 - [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
+- [Google News] Cómo cazar animales en GTA 6: cuáles son las mejores armas y qué hacer con las piezas de caza - Diario AS — <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0kxVXVNM2dSNkp3dE1idjc2ZlRkek1YZVpNYj
 - [Google News] GTA 6: De dudosa procedencia - Misión al 100% - Vandal — <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFJwQjRFOS14MW1BbC1pZGV0SEVmdm5aNUJGY2
-- [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
 - [Google News] Ve a ver a las Real Dimez en GTA 6 - Walkthrough de Artista principal en el Capítulo 3 - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTlSTzBUWDJoYkN3X2NLZG5TdGtfSlEzSWszZ3
-- [Google News] Un nuevo truco para jugar a GTA 6 en primera persona ha sido descubierto a pocas horas de solucionar el anterior - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdHd0aEllMDdXMWtkeUdOWEJ6azhJd2xUMVdTeG
+- [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
