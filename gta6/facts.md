@@ -126,8 +126,8 @@
 - [Google News] ¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVEg5U2Yxa3lZS2RGYjBVNWY1Y2VaVDFFWml1aV
 
 ## Tendencias Virales — 2026-12-02
+- [Google News] GTA 6: De dudosa procedencia - Misión al 100% - Vandal — <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFJwQjRFOS14MW1BbC1pZGV0SEVmdm5aNUJGY2
 - [Google News] Lista de todas las misiones principales de historia y capítulos de GTA 6 - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGpUTl9DR2R5RTJGMlBfU2xmbFZ4TkhPZzZVam
 - [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
 - [Google News] ¿Cuántas misiones tiene la historia principal de GTA 6? Todas las principales y secundarias hasta completar el - Diario AS — <a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMG9qc2I5RE43UUFHQ0pzTmRIQzZaVUhJRlNYcF
-- [Google News] Los jugadores de GTA 6 descubren que el mundo de Rockstar podría cambiar en función del calendario de la vida real - Vandal — <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxORGJBNEh0NUNoakhZNE5ER0VQdkc1OG1jRm54U1
 - [Google News] ¿Ha sufrido downgrade GTA 6 con sus parches? Los gurús del hardware ha dado con el "culpable" - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOcF9SUm13OWtpZ3M5OTVaQ3Y4cFA4eWJUSWJyNl
