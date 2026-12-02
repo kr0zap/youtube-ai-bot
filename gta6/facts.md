@@ -128,6 +128,6 @@
 ## Tendencias Virales — 2026-12-02
 - [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
 - [Google News] GTA 6: De dudosa procedencia - Misión al 100% - Vandal — <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFJwQjRFOS14MW1BbC1pZGV0SEVmdm5aNUJGY2
+- [Google News] Galería: El clima dinámico de GTA 6 - IGN España — <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWR6bUE3RGlUY3NJZjFKeks1WGZYUGRPZmdLQ3
 - [Google News] Los mejores vehículos para cada situación en GTA 6 - Red Bull — <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMHhuSEthTFU5eDZPRDZ5NkQxNFd2amhYbnZESF
-- [Google News] GTA 6 aún no debuta en PC, pero ya habría provocado una caída de millones de dólares en los ingresos de Steam - LEVELUP — <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTVhDOXFtWGF3UDBqNHU5LXl0UVk4XzAybTFvY2
-- [Google News] ¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVEg5U2Yxa3lZS2RGYjBVNWY1Y2VaVDFFWml1aV
+- [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
