@@ -126,8 +126,8 @@
 - [Google News] ¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVEg5U2Yxa3lZS2RGYjBVNWY1Y2VaVDFFWml1aV
 
 ## Tendencias Virales — 2026-12-02
-- [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
-- [Google News] GTA 6: De dudosa procedencia - Misión al 100% - Vandal — <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFJwQjRFOS14MW1BbC1pZGV0SEVmdm5aNUJGY2
-- [Google News] Galería: El clima dinámico de GTA 6 - IGN España — <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWR6bUE3RGlUY3NJZjFKeks1WGZYUGRPZmdLQ3
-- [Google News] Los mejores vehículos para cada situación en GTA 6 - Red Bull — <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMHhuSEthTFU5eDZPRDZ5NkQxNFd2amhYbnZESF
-- [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
+- [Google News] GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Rockstar Just Shipped - Forbes — <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeFZZY1JvQjF2YS00WmU4ZXUybmFmY2R3bFUzWU
+- [Google News] GTA 6 door codes: All locked doors and lockers - Radio Times — <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1YUGNOUlJnZ0ZUbzhoNHB6WWVLUEZhQkoyZHpPYW
+- [Google News] Rockstar's biggest GTA 6 DMCA takedown yet wipes 7,800 unofficial PC ports off GitHub - XDA — <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0NQMDZsOUhNNm9NWkFfbFBKZEJVcExrSWNKWl
+- [Google News] Turtle Beach Palm Hunt will give one GTA 6 player $25,000 USD in cash for finding a tree that resembles its logo - TweakTown — <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcnBPeEMwZG56VXMyZFRmbmhLb1NYX3FwRTdoeW
+- [Google News] GTA 6 Pet Cemetery Easter Egg Location and Guide - Mobalytics — <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0ZFS0VIYTRHMmlaZm13aWphaDhGOWZ6SHRsVU
