@@ -129,5 +129,5 @@
 - [Google News] GTA 6: Qué hacer después de terminar la historia principal - Red Bull — <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmxGR1RWbnlwZzFlZUllMzRLc2NMWTU1RU5YMU
 - [Google News] GTA 6: De dudosa procedencia - Misión al 100% - Vandal — <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFJwQjRFOS14MW1BbC1pZGV0SEVmdm5aNUJGY2
 - [Google News] Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos - VidaExtra — <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzNMOWRoOHU4MWpoMGJQa0NNQl9YTGRpX1ZBY1
-- [Google News] Galería: El clima dinámico de GTA 6 - IGN España — <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWR6bUE3RGlUY3NJZjFKeks1WGZYUGRPZmdLQ3
-- [Google News] ¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVEg5U2Yxa3lZS2RGYjBVNWY1Y2VaVDFFWml1aV
+- [Google News] Ve a ver a las Real Dimez en GTA 6 - Walkthrough de Artista principal en el Capítulo 3 - Eurogamer.es — <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTlSTzBUWDJoYkN3X2NLZG5TdGtfSlEzSWszZ3
+- [Google News] Un nuevo truco para jugar a GTA 6 en primera persona ha sido descubierto a pocas horas de solucionar el anterior - Hobbyconsolas — <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdHd0aEllMDdXMWtkeUdOWEJ6azhJd2xUMVdTeG
