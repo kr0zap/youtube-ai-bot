@@ -131,3 +131,10 @@
 - [Google News] ‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’ - Forbes — <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnBoempUMU9xcjRkbl8wWFg4cjJQYkh4R0pQdn
 - [Google News] GTA 6 can teach you to buy flowers. Real love? That's harder - Axios — <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE55d1RuU0s5QWtqcHlISEV4cXltcHliYmJnV0g4bV
 - [Google News] GTA 6: Here's Where To Find Two Game-Changing Muscle Car Barn Finds - HotCars — <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE92LXdyUEpNMjNadnZnX3VuaFZ4TElxazlTcWtpd1
+
+## Tendencias Virales — 2026-12-03
+- [Google News] Descarga gratis el port de GTA 6 para PC que supera los 170 FPS con DLSS y Frame Generation en tarjetas gráficas NVIDIA - Tarreo — <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmpVa1VQTTRZRWw2aVBBNlRiMzJqcVZXVm9ybl
+- [Google News] El lanzamiento de GTA 6 ha sido tan grande que su efecto se ha notado hasta en Steam, y eso que el mundo abierto de Rockstar aún no está en PC - 3DJuegos — <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVTVVTTcyQkh2MUZBb25WRTd4SnZTZjMyX0dnVl
+- [Google News] GTA 6: Los mejores easter eggs y recompensas - Vandal — <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1
+- [Google News] Cómo completar GTA 6 al 100%: todos los requisitos, actividades, tareas y coleccionables - Diario AS — <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ1dycjFFbVpUbm8tN2JYS0NIUGNOOGV6VldzZW
+- [Google News] Fenómeno total: GTA 6 se convierte en el mayor lanzamiento en la historia de PlayStation - TVN — <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHhqNG1hYVhxRllpTGFhV2IxdU8tSms0OEEtMG
